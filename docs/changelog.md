@@ -1,1 +1,1 @@
-## PaintyLux Changelog (2026-10-15)
+## PaintyLux Changelog (2026-11-01)
